@@ -1,5 +1,5 @@
 module.exports = {
-    printWidth: 100, //每行最多显示的字符数
+    printWidth: 120, //每行最多显示的字符数
     tabWidth: 2, //tab的宽度 2个字符
     useTabs: false, //禁止使用tab代替空格
     semi: true, //结尾使用分号

@@ -130,9 +130,10 @@ export class FlyingEnemy extends Enemy {
 
     // 移动方式：基于sin
     this.angle = 0;
+    // 速度
     this.va = Math.random() * 2 + 2; // 2 ~ 4
 
-    // 上下浮动的随机值  0.2 -- 0.3  --> 0.1 ~ 0.45
+    // 上下浮动范围的随机值  0.2 -- 0.3  --> 0.1 ~ 0.45
     this.curve = Math.random() * 0.1 + 0.2;
   }
   move() {
